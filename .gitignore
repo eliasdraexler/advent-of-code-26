@@ -1,0 +1,13 @@
+# Build output
+/target/
+*.class
+
+# Local editor settings
+/.idea/
+*.iml
+/.vscode/
+.DS_Store
+
+# Personal puzzle inputs
+/inputs/*
+!/inputs/.gitkeep
