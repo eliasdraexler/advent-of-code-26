@@ -3,6 +3,7 @@ package aoc;
 import aoc.days.Day01;
 import aoc.days.Day02;
 import aoc.days.Day03;
+import aoc.days.Day04;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -29,6 +30,7 @@ public final class Main {
                 case 1 -> new Day01();
                 case 2 -> new Day02();
                 case 3 -> new Day03();
+                case 4 -> new Day04();
                 // Add each new day here, e.g. case 2 -> new Day02();
                 default -> throw new IllegalArgumentException(
                         "Day " + dayNumber + " has no implementation yet.");
